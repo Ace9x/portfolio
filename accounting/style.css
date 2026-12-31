@@ -50,6 +50,7 @@ ul{margin:0;padding:0}
 @media(hover:hover){.btn:hover{background:var(--acd)}}
 .btn.ghost{background:transparent;color:var(--ac);box-shadow:none}
 .nav .btn{min-height:48px;color:#fff}
+.nav a.btn,.nav a.btn:hover,.nav a.btn:active,.nav a.btn[aria-current]{color:#fff}
 
 .hero{padding:28px 0 0}
 .hero .grid{display:grid;gap:24px;align-items:end}

@@ -47,6 +47,7 @@ ul{margin:0;padding:0}
 @media(hover:hover){.btn:hover{background:#D4B56A}}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink);box-shadow:none}
 .nav .btn{min-height:48px;color:#12110F}
+.nav a.btn,.nav a.btn:hover,.nav a.btn:active,.nav a.btn[aria-current]{color:#12110F}
 
 .hero{position:relative;min-height:min(82vh,760px);display:grid;align-items:end;overflow:hidden}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
